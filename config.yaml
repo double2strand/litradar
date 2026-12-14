@@ -1,0 +1,164 @@
+# litradar reading list.
+# Turn a topic on or off, change its weight, append extra_keywords, or replace
+# keywords entirely. Built-in ids keep the packaged keyword list when `keywords`
+# is omitted. `litradar categories` prints the list that will actually be used.
+#
+# Weights are relative. A higher weight ranks that topic above an equally good
+# match in a lower-weighted topic. min_score drops papers with only a glancing hit.
+
+timezone: Europe/London
+lookback_days: 7
+top_n: 10
+shortlist: 25
+min_score: 0.25
+retention_days: 365
+email_when_empty: true
+contact_email: litradar@example.com
+
+reader:
+  name: Tushar Warrier
+  profile: >
+    Molecular biologist at the Wellcome Sanger Institute and founding scientist
+    at GeneQuanta. Works on SELEX, aptamers, transcription-factor DNA binding
+    and specificity, epigenetics and chromatin, and NGS methods.
+
+interests:
+  - id: selex_aptamers
+    weight: 1.7
+    enabled: true
+  - id: tf_dna_binding
+    weight: 1.6
+    enabled: true
+  - id: epigenetics_chromatin
+    weight: 1.4
+    enabled: true
+  - id: ngs_methods
+    weight: 1.3
+    enabled: true
+  - id: nucleic_acid_engineering
+    weight: 1.3
+    enabled: true
+  - id: single_cell_genomics
+    weight: 1.2
+    enabled: true
+
+  # Broader life-sciences topics. They are off for ranking and still used as
+  # secondary labels. Set enabled: true to let them compete for the daily ten.
+  - id: rna_biology
+    enabled: false
+  - id: crispr_tools
+    enabled: false
+  - id: structural_biology
+    enabled: false
+  - id: computational_biology
+    enabled: false
+  - id: gene_regulation
+    enabled: false
+  - id: proteomics
+    enabled: false
+  - id: immunology
+    enabled: false
+  - id: cancer_genomics
+    enabled: false
+  - id: microbiology
+    enabled: false
+
+  # Example of a topic that is not in the packaged taxonomy:
+  # - id: plant_chromatin
+  #   name: Plant chromatin
+  #   weight: 1.0
+  #   enabled: false
+  #   keywords:
+  #     - plant chromatin
+  #     - Arabidopsis epigenetics
+
+custom_keywords:
+  weight: 1.2
+  terms: []
+  # terms:
+  #   - "HT-SELEX"
+  #   - "spec-seq"
+
+# Papers by these authors are kept even when the topic score is low.
+# "Warrier T" matches "Tushar Warrier" and "Warrier, T."
+must_include_authors: []
+# must_include_authors:
+#   - "Tushar Warrier"
+
+sources:
+  biorxiv:
+    enabled: true
+    # Add medrxiv here if you also want that server.
+    servers:
+      - biorxiv
+    max_papers: 800
+  pubmed:
+    enabled: true
+    # Per interest query. NCBI_API_KEY (optional secret) raises the rate limit.
+    retmax: 80
+  journals:
+    - id: nature
+      name: Nature
+      rss: https://www.nature.com/nature.rss
+      issn: "0028-0836"
+      enabled: true
+    - id: nature-methods
+      name: Nature Methods
+      rss: https://www.nature.com/nmeth.rss
+      issn: "1548-7091"
+      enabled: true
+    - id: nature-biotechnology
+      name: Nature Biotechnology
+      rss: https://www.nature.com/nbt.rss
+      issn: "1087-0156"
+      enabled: true
+    - id: nature-genetics
+      name: Nature Genetics
+      rss: https://www.nature.com/ng.rss
+      issn: "1061-4036"
+      enabled: true
+    - id: nature-structural-molecular-biology
+      name: Nature Structural & Molecular Biology
+      rss: https://www.nature.com/nsmb.rss
+      issn: "1545-9993"
+      enabled: true
+    - id: science
+      name: Science
+      rss: https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science
+      issn: "0036-8075"
+      enabled: true
+    - id: science-advances
+      name: Science Advances
+      rss: https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv
+      issn: "2375-2548"
+      enabled: true
+    - id: cell
+      name: Cell
+      rss: https://www.cell.com/cell/current.rss
+      issn: "0092-8674"
+      enabled: true
+    - id: molecular-cell
+      name: Molecular Cell
+      rss: https://www.cell.com/molecular-cell/current.rss
+      issn: "1097-2765"
+      enabled: true
+    - id: cell-genomics
+      name: Cell Genomics
+      rss: https://www.cell.com/cell-genomics/current.rss
+      issn: "2666-979X"
+      enabled: true
+    - id: cell-reports
+      name: Cell Reports
+      rss: https://www.cell.com/cell-reports/current.rss
+      issn: "2211-1247"
+      enabled: false
+    - id: nature-communications
+      name: Nature Communications
+      rss: https://www.nature.com/ncomms.rss
+      issn: "2041-1723"
+      enabled: false
+
+paths:
+  digest_dir: digests
+  site_dir: docs
+  state_path: data/seen.json
