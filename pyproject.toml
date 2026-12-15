@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litradar"
+version = "0.1.0"
+description = "Daily scientific-literature alerts ranked against a personal reading list"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Tushar Warrier" }]
+keywords = ["literature", "pubmed", "biorxiv", "digest", "selex"]
+dependencies = [
+  "httpx>=0.27,<1",
+  "PyYAML>=6,<7",
+  "feedparser>=6.0,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+litradar = "litradar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
