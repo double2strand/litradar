@@ -1,4 +1,71 @@
 {
-  "version": 1,
-  "papers": {}
+  "papers": {
+    "doi:10.1016/j.micres.2026.128867": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "transcription factor regulatory schemes in pseudomonas aeruginosa and pseudomonas syringae"
+    },
+    "doi:10.3390/cancers18233845": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "a pbx1 responsive transcriptional module is associated with aggressive behaviour and treg enriched niches in intrahepatic cholangiocarcinoma"
+    },
+    "doi:10.34133/cancomm.0078": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "high risk hpv integration reprograms cis regulatory architecture through hpv specific stripe transcription factors"
+    },
+    "doi:10.64898/2026.12.08.772279": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "paired single nucleus multiome analysis identifies disrupted cis regulatory networks in the substantia nigra of donors with parkinsons disease and lewy body dementia"
+    },
+    "doi:10.64898/2026.12.08.772371": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "sox4 remodels epithelial fibroblast communication through the prss3 f2r signaling in gastric cancer"
+    },
+    "doi:10.64898/2026.12.09.772649": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "chromatin accessibility and rewired transcription factor circuits govern adhesion in candidozyma auris"
+    },
+    "doi:10.64898/2026.12.09.772781": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "flex m enables sample multiplexed single cell rna and atac profiling"
+    },
+    "doi:10.64898/2026.12.10.773148": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "data driven guidelines for high quality cut and tag experiments"
+    },
+    "doi:10.64898/2026.12.11.773152": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "retention of pressure induced chromatin accessibility does not exceed a matched background null"
+    },
+    "doi:10.64898/2026.12.11.773221": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "batf3 and bcl6 are associated with cd8 t cell hyporesponsiveness in chronic infection and cancer"
+    },
+    "pmid:43153896": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "transcription factor regulatory schemes in pseudomonas aeruginosa and pseudomonas syringae"
+    },
+    "pmid:43168834": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "high risk hpv integration reprograms cis regulatory architecture through hpv specific stripe transcription factors"
+    },
+    "pmid:43173898": {
+      "digest": "2026-12-15",
+      "seen": "2026-12-15",
+      "title": "a pbx1 responsive transcriptional module is associated with aggressive behaviour and treg enriched niches in intrahepatic cholangiocarcinoma"
+    }
+  },
+  "updated": "2026-12-15T01:50:35+00:00",
+  "version": 1
 }
